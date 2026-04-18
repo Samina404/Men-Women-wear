@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Premium Women's Chikankari Collection. Handcrafted ethnic wear for the modern woman.">
+    <title>Womens Wear | Traditional Chikankari</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- AOS Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body data-page="womens">
+
+    <!-- Header Section (Reverted Original Style) -->
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">TEXTILE.<span>COM</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="womens.html">Womens Wear</a></li>
+                        <li class="nav-item"><a class="nav-link" href="mens.html">Mens Wear</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center ms-lg-4 mt-3 mt-lg-0">
+                        <a href="cart.html" class="text-dark position-relative" aria-label="View cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-circle bg-accent cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-main">
+        <!-- Banner Section -->
+        <section class="page-banner womens-banner">
+            <div class="container" data-aos="fade-up">
+                <h1 class="display-3 fw-bold mb-3">Womens Wear</h1>
+                <p class="lead">Exquisite  Collection for every woman</p>
+                <div class="mt-4">
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Listing -->
+        <section id="collection" class="section-padding collection-section">
+            <div class="container">
+                <div class="collection-panel p-4 p-lg-5">
+                    <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3 mb-4">
+                        <div>
+                            <p class="text-uppercase small text-muted mb-2 collection-kicker">Women’s Collection</p>
+                            <h2 class="fw-bold mb-2">Crafted for Everyday Elegance</h2>
+                            <p class="text-muted mb-0">Premium fabric, refined silhouettes, and hand-finished details.</p>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="search-container p-1">
+                                <div class="input-group">
+                                    <span class="input-group-text border-0 bg-transparent"><i
+                                            class="fa-solid fa-magnifying-glass"></i></span>
+                                    <input type="text" class="form-control border-0" id="section-search"
+                                        placeholder="Search sarees, kurtis, anarkalis...">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="filter-group filter-pills mb-2">
+                        <a href="#" class="filter-link active" data-filter="all">All Items</a>
+                        <a href="#" class="filter-link" data-filter="popular">Popular</a>
+                        <a href="#" class="filter-link" data-filter="trending">Trending</a>
+                    </div>
+
+                    <section id="search-results-section" class="search-results-section">
+                        <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 mb-3">
+                            <div>
+                                <h3 class="h5 fw-bold mb-1">Search results</h3>
+                                <p id="search-query-text" class="text-muted small mb-0"></p>
+                            </div>
+                            <button id="close-search" class="btn btn-outline-dark btn-sm rounded-pill px-4">Clear</button>
+                        </div>
+                        <div class="row" id="search-results-container"></div>
+                    </section>
+
+                    <div class="row mt-4" id="womens-product-container">
+                        <!-- Products will be loaded via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-v2">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-12 mb-5 mb-lg-0">
+                    <a class="navbar-brand mb-4 d-block fs-2" href="index.html">TEXTILE.<span>COM</span></a>
+                    <div class="footer-contact-info">
+                        <div class="d-flex mb-3">
+                            <i class="fa-solid fa-location-dot mt-1 me-3 text-accent"></i>
+                            <p class="mb-0">1234 Ethnic Lane, Chikankari Bazaar, Tradition City, Heritage State -
+                                567890, India.</p>
+                        </div>
+                        <div class="d-flex mb-3">
+                            <i class="fa-solid fa-phone mt-1 me-3 text-accent"></i>
+                            <p class="mb-0">+91 98765 43210</p>
+                        </div>
+                        <div class="d-flex mb-3">
+                            <i class="fa-solid fa-envelope mt-1 me-3 text-accent"></i>
+                            <p class="mb-0">support@yourstore.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <h5>Mens Collection</h5>
+                    <ul>
+                        <li><a href="mens.html">Chikankari Kurtas</a></li>
+                        <li><a href="mens.html">Nehru Jackets</a></li>
+                        <li><a href="mens.html">Ethnic Shirts</a></li>
+                        <li><a href="mens.html">Wedding Edit</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <h5>Womens Collection</h5>
+                    <ul>
+                        <li><a href="womens.html">Indo-Western</a></li>
+                        <li><a href="womens.html">Designer Kurtis</a></li>
+                        <li><a href="womens.html">Anarkalis</a></li>
+                        <li><a href="womens.html">Sarees & Dupattas</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <h5>Information</h5>
+                    <ul>
+                        <li><a href="about.html">About Our Story</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-12 col-6 mb-4">
+                    <h5>Follow Us</h5>
+                    <div class="d-flex gap-3 fs-5 mt-3">
+                        <a href="#" class="text-white opacity-75 hover-accent" aria-label="Facebook"><i
+                                class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="text-white opacity-75 hover-accent" aria-label="Instagram"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="text-white opacity-75 hover-accent" aria-label="Pinterest"><i
+                                class="fa-brands fa-pinterest"></i></a>
+                        <a href="#" class="text-white opacity-75 hover-accent" aria-label="Twitter"><i
+                                class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom-v2 text-center small text-muted">
+                <p>&copy; 2026 TraditionalChikankari. All Rights Reserved. Crafted for Men & Women Collections.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Shopping Cart | TEXTILE.COM</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="cart">
+
+    <!-- Header Section -->
+    <header>
+        
+        <nav class="navbar navbar-expand-lg sticky-top border-bottom py-3">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    TEXTILE<span>.COM</span>
+                </a>
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto text-uppercase small fw-bold letter-spacing-1">
+                        <li class="nav-item"><a class="nav-link px-3" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="womens.html">Women</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="mens.html">Men</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="about.html">Our Story</a></li>
+                        <li class="nav-item"><a class="nav-link px-3 active" href="cart.html"><i class="fa-solid fa-cart-shopping me-1"></i> Cart</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="section-padding">
+        <div class="container">
+            <h1 class="display-5 fw-bold mb-5 text-center">Shopping Bag</h1>
+            
+            <div id="cart-content" class="row d-none">
+                <!-- Cart Items Table -->
+                <div class="col-lg-8">
+                    <div class="table-responsive">
+                        <table class="table cart-table">
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Price</th>
+                                    <th>Quantity</th>
+                                    <th>Subtotal</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody id="cart-items-tbody">
+                                <!-- Items will be dynamically loaded -->
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <a href="womens.html" class="text-dark text-decoration-none small fw-bold text-uppercase letter-spacing-1">
+                            <i class="fa-solid fa-arrow-left me-2"></i> Continue Shopping
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Order Summary Side -->
+                <div class="col-lg-4 mt-5 mt-lg-0">
+                    <div class="summary-card shadow-sm">
+                        <h4 class="fw-bold mb-4">Summary</h4>
+                        <div class="d-flex justify-content-between mb-3">
+                            <span class="text-muted">Subtotal</span>
+                            <span id="cart-subtotal" class="fw-bold">LKR 0</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-3">
+                            <span class="text-muted">Estimated Shipping</span>
+                            <span class="text-success fw-bold">Free</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-4 pb-4 border-bottom">
+                            <span class="text-muted">Tax</span>
+                            <span class="fw-bold">LKR 0</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-5">
+                            <h5 class="fw-bold">Total</h5>
+                            <h5 id="cart-total" class="fw-bold text-accent">LKR 0</h5>
+                        </div>
+                        
+                        <button id="checkout-btn" class="btn btn-atc w-100 mb-3 py-3 shadow-sm">Checkout</button>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- Empty Cart State -->
+            <div id="empty-cart" class="empty-cart-state d-none">
+                <div class="mb-4">
+                    <i class="fa-solid fa-cart-arrow-down fa-4x text-accent opacity-25"></i>
+                </div>
+                <h3>Your bag is empty</h3>
+                <p class="text-muted mb-5">Looks like you haven't added anything to your cart yet.</p>
+                <a href="womens.html" class="btn btn-buy-now px-5">Start Shopping</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-v2">
+        <div class="container text-center">
+             <p class="text-muted small mb-0">&copy; 2026 Traditional Chikankari. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Discover the finest collection of men and women's textile and dresses. Premium quality garments for every occasion.">
+    <meta name="keywords" content="textile, dresses, men fashion, women fashion, luxury apparel, premium clothes">
+    <title>TEXTILE.COM | Premium Men & Women Apparel</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- AOS Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">MEN & WOMEN <span>WEAR</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="womens.html">Womens Wear</a></li>
+                        <li class="nav-item"><a class="nav-link" href="mens.html">Mens Wear</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                        <a href="cart.html" class="text-dark position-relative" aria-label="View cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-circle bg-accent cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container fade-in">
+                <p class="text-uppercase mb-2 letter-spacing-2">Essence of Elegance</p>
+                <h1>Timeless Textile <br> Collection</h1>
+                <p class="lead mb-4">Crafting beauty through fabric and design.</p>
+                <a href="mens.html" class="btn btn-premium">Explore Shop</a>
+            </div>
+        </section>
+
+        <!-- Category Grid -->
+        <section class="category-grid container my-5">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="category-card">
+                        <img src="assets/images/women-saree.jpg" alt="HOC Crafts">
+                        <div class="category-overlay">
+                            <h4>HOC CRAFTS</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="category-card">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.4IeuVJenYPSjdjAQ9QXD5gHaNK?pid=ImgDet&w=187&h=333&c=7&dpr=1.4&o=7&rm=3" alt="Sahiba Bali">
+                        <div class="category-overlay">
+                            <h4>MENS EXCLUSIVE <br> <small>X HOC</small></h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="category-card">
+                        <img src="assets/images/women-dress.jpg" alt="Wedding Edit">
+                        <div class="category-overlay">
+                            <h4>WEDDING EDIT</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="category-card">
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.Y7B6XP9sPyGsyGBnbMER-wHaNK?pid=ImgDet&w=188&h=333&c=7&dpr=1.4&o=7&rm=3" alt="Winter Edit">
+                        <div class="category-overlay">
+                            <h4>WINTER EDIT</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> <!-- Special Crafts for Womens -->
+        <section id="womens-crafts" class="section-padding">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2>Special Crafts</h2>
+                    <p>FOR WOMEN</p>
+                </div>
+
+                <!-- Restore Search Bar -->
+                <div class="row justify-content-center mb-5">
+                    <div class="col-md-6">
+                        <div class="search-container shadow-sm p-1 bg-white rounded">
+                            <div class="input-group">
+                                <span class="input-group-text border-0 bg-transparent"><i
+                                        class="fa-solid fa-magnifying-glass"></i></span>
+                                <input type="text" class="form-control border-0" id="section-search"
+                                    placeholder="Search for products, brands and more">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <a href="#" class="filter-link active" data-filter="all">All</a>
+                    <a href="#" class="filter-link" data-filter="popular">Popular</a>
+                    <a href="#" class="filter-link" data-filter="trending">Trending</a>
+                </div>
+
+                <div class="row" id="womens-product-container">
+                    <!-- Products will be loaded via JS -->
+                </div>
+
+                <div class="text-center mt-5">
+                    <a href="womens.html" class="btn btn-terracotta btn-lg px-5">View All Collection</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Crafts for Mens -->
+        <section id="mens-crafts" class="section-padding bg-secondary-soft">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2>Special Crafts</h2>
+                    <p>FOR MEN</p>
+                </div>
+
+                <div class="filter-group">
+                    <a href="#" class="filter-link active" data-filter="all">All</a>
+                    <a href="#" class="filter-link" data-filter="popular">Popular</a>
+                    <a href="#" class="filter-link" data-filter="trending">Trending</a>
+                </div>
+
+                <div class="row" id="mens-product-container">
+                    <!-- Products will be loaded via JS -->
+                </div>
+
+                <div class="text-center mt-5">
+                    <a href="mens.html" class="btn btn-terracotta btn-lg px-5">View All Collection</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section">
+            <div class="container">
+                <div class="row g-4 text-center">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="badge-item">
+                            <div class="badge-icon-circle"><i class="fa-solid fa-truck-fast"></i></div>
+                            <h5 class="fw-bold mt-3">Free Shipping</h5>
+                            <p class="text-muted small">Enjoy free shipping on everything.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="badge-item">
+                            <div class="badge-icon-circle"><i class="fa-solid fa-circle-info"></i></div>
+                            <h5 class="fw-bold mt-3">Customer Support</h5>
+                            <p class="text-muted small">Always here to assist you.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="badge-item">
+                            <div class="badge-icon-circle"><i class="fa-solid fa-credit-card"></i></div>
+                            <h5 class="fw-bold mt-3">Secure Payment</h5>
+                            <p class="text-muted small">Fast, safe, and secure payments.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="badge-item">
+                            <div class="badge-icon-circle"><i class="fa-solid fa-cart-shopping"></i></div>
+                            <h5 class="fw-bold mt-3">Seamless Shopping</h5>
+                            <p class="text-muted small">Smooth, easy, and convenient.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Season Styles Section (One Women, One Men Model) -->
+        <section class="new-season-section section-padding">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <!-- Left Model (Women) -->
+                    <div class="col-lg-4" data-aos="fade-right">
+                        <div class="promo-card promo-full shadow-lg">
+                            <div class="promo-image-wrapper">
+                                <img src="assets/images/women-dress.jpg" alt="Ladies Wear" class="img-fluid promo-img">
+                                <div class="promo-overlay">
+                                    <div class="promo-content">
+                                        <h5 class="fw-bold text-white mb-0">Ladies Wear</h5>
+                                        <a href="womens.html" class="btn-circular"><i class="fa-solid fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Center Promo Text -->
+                    <div class="col-lg-4 text-center px-lg-4" data-aos="fade-up">
+                        <span class="text-accent fw-bold text-uppercase letter-spacing-2 mb-3 d-block">Curated for 2026</span>
+                        <h2 class="display-5 fw-bold mb-4">New Season Styles</h2>
+                        <p class="text-muted mb-5">Discover the latest additions to our best-selling ethnic collection
+                            for this season. Crafted with passion, worn with pride.</p>
+                        <a href="womens.html"
+                            class="btn btn-terracotta rounded-pill px-5 py-3 text-uppercase fw-bold small letter-spacing-1">Shop
+                            Now</a>
+                    </div>
+
+                    <!-- Right Model (Men) -->
+                    <div class="col-lg-4" data-aos="fade-left">
+                        <div class="promo-card promo-full shadow-lg">
+                            <div class="promo-image-wrapper">
+                                <img src="https://i.pinimg.com/originals/3a/cf/ce/3acfce2f11c444a366a8a8d2cf9ff10a.jpg" alt="Mens Wear" class="img-fluid promo-img">
+                                <div class="promo-overlay">
+                                    <div class="promo-content">
+                                        <h5 class="fw-bold text-white mb-0">Mens Wear</h5>
+                                        <a href="mens.html" class="btn-circular"><i class="fa-solid fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer V2 -->
+    <footer class="footer-v2">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-12 mb-5 mb-lg-0">
+                    <a class="navbar-brand mb-4 d-block fs-2" href="index.html">TEXTILE.<span>COM</span></a>
+                    <div class="footer-contact-info">
+                        <div class="d-flex mb-3">
+                            <i class="fa-solid fa-location-dot mt-1 me-3 text-accent"></i>
+                            <p class="mb-0">1234 Ethnic Lane, Chikankari Bazaar, Tradition City, Heritage State -
+                                567890, India.</p>
+                        </div>
+                        <div class="d-flex mb-3">
+                            <i class="fa-solid fa-phone mt-1 me-3 text-accent"></i>
+                            <p class="mb-0">+91 98765 43210</p>
+                        </div>
+                        <div class="d-flex mb-3">
+                            <i class="fa-solid fa-envelope mt-1 me-3 text-accent"></i>
+                            <p class="mb-0">support@yourstore.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <h5>Mens Collection</h5>
+                    <ul>
+                        <li><a href="mens.html">Chikankari Kurtas</a></li>
+                        <li><a href="mens.html">Nehru Jackets</a></li>
+                        <li><a href="mens.html">Ethnic Shirts</a></li>
+                        <li><a href="mens.html">Wedding Edit</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <h5>Womens Collection</h5>
+                    <ul>
+                        <li><a href="womens.html">Indo-Western</a></li>
+                        <li><a href="womens.html">Designer Kurtis</a></li>
+                        <li><a href="womens.html">Anarkalis</a></li>
+                        <li><a href="womens.html">Sarees & Dupattas</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <h5>Information</h5>
+                    <ul>
+                        <li><a href="about.html">About Our Story</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-12 col-6 mb-4">
+                    <h5>Follow Us</h5>
+                    <div class="d-flex gap-3 fs-5 mt-3">
+                        <a href="#" class="text-white opacity-75 hover-accent" aria-label="Facebook"><i
+                                class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="text-white opacity-75 hover-accent" aria-label="Instagram"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="text-white opacity-75 hover-accent" aria-label="Pinterest"><i
+                                class="fa-brands fa-pinterest"></i></a>
+                        <a href="#" class="text-white opacity-75 hover-accent" aria-label="Twitter"><i
+                                class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom-v2 text-center small text-muted">
+                <p>&copy; 2026 TraditionalChikankari. All Rights Reserved. Crafted for Men & Women Collections.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
