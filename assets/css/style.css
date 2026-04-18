@@ -471,17 +471,38 @@ a:hover {
     z-index: 10;
     border-radius: 999px;
     border: 1px solid rgba(31, 41, 55, 0.08);
+    transition: var(--transition);
 }
 
 .save-badge {
     position: absolute;
     top: 15px;
     left: 15px;
-    background: var(--white);
-    padding: 2px 8px;
+    background: var(--accent);
+    color: var(--white);
+    padding: 2px 10px;
     font-size: 0.65rem;
-    border: 1px solid #eee;
+    font-weight: 600;
     border-radius: 999px;
+    z-index: 10;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 576px) {
+    .badge-float {
+        top: 8px;
+        right: 8px;
+        padding: 2px 8px;
+        font-size: 0.6rem;
+    }
+
+    .save-badge {
+        top: 35px;
+        /* Staggered to avoid horizontal overlap on very narrow screens */
+        left: 8px;
+        padding: 2px 8px;
+        font-size: 0.55rem;
+    }
 }
 
 .buy-btn-overlay {
@@ -1411,14 +1432,14 @@ a:hover {
     box-shadow: 0 5px 15px rgba(192, 124, 89, 0.2);
 }
 
-.form-floating > .form-control:focus,
-.form-floating > .form-control:not(:placeholder-shown) {
+.form-floating>.form-control:focus,
+.form-floating>.form-control:not(:placeholder-shown) {
     padding-top: 1.625rem;
     padding-bottom: 0.625rem;
 }
 
-.form-floating > .form-control:focus ~ label,
-.form-floating > .form-control:not(:placeholder-shown) ~ label {
+.form-floating>.form-control:focus~label,
+.form-floating>.form-control:not(:placeholder-shown)~label {
     color: var(--accent);
     opacity: 0.8;
 }
@@ -1480,7 +1501,8 @@ a:hover {
         padding-left: 15px;
         padding-right: 15px;
         max-width: 100%;
-        overflow: hidden; /* Extra safety for child animations */
+        overflow: hidden;
+        /* Extra safety for child animations */
     }
 
     .row {
@@ -1488,7 +1510,7 @@ a:hover {
         margin-right: -10px;
     }
 
-    .row > * {
+    .row>* {
         padding-left: 10px;
         padding-right: 10px;
     }
